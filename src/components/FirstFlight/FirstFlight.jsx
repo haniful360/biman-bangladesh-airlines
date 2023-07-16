@@ -4,7 +4,7 @@ import FirstFlightDetails from '../FirstFlightDetails/FirstFlightDetails';
 import FirstFireSummery from '../FirstFareSummery/FirstFareSummery';
 import FirstFarePolicy from '../FirstFarePolicy/FirstFarePolicy';
 import FirstBaggage from '../FirstBaggage/FirstBaggage';
-const Navbar = () => {
+const FirstFlight = () => {
     const [toggleState, setToggleState] = useState(1);
     
 
@@ -14,9 +14,9 @@ const Navbar = () => {
     
 
     return (
-        <div className=' rounded-md'>
-            <div className="">
-                <div className="bloc-tabs">
+        <div className='p-2 pt-4 shadow rounded-md'>
+            <div>
+                <div className="bloc-tabs text-[16px]">
                     <button
                         className={toggleState === 1 ? "tabs active-tabs" : "tabs"}
                         onClick={() => toggleTab(1)}
@@ -27,7 +27,7 @@ const Navbar = () => {
                         className={toggleState === 2 ? "tabs active-tabs" : "tabs"}
                         onClick={() => toggleTab(2)}
                     >
-                        FIRE SUMMERY
+                        FARE SUMMERY
                     </button>
                     <button
                         className={toggleState === 3 ? "tabs active-tabs" : "tabs"}
@@ -76,4 +76,4 @@ const Navbar = () => {
     );
 };
 
-export default Navbar;
+export default FirstFlight;
