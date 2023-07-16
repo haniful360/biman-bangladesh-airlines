@@ -2,7 +2,7 @@ import React from 'react';
 
 const FirstFlightDetails = () => {
     return (
-        <section>
+        <section className='max-w-5xl mx-auto'>
             <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6'>
                 <div>
                     <img className='w-8 h-8' src="https://i.ibb.co/DGCKnXV/airlines-logo.png" alt="" />
